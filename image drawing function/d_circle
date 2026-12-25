@@ -1,0 +1,13 @@
+import cv2
+image= cv2.imread("opencv/testing.jpg")
+if image is None:
+    print("oops! your image is not loaded")
+else:
+    center= (150,150)
+    radius= (200)
+    color= (0,0,500)
+    thickness= -1
+    cv2.circle(image, center, radius,color,thickness)
+    cv2.imshow("drawing the cirlce",image)
+    cv2.waitKey(0)
+    cv2.destroyAllWindows()
